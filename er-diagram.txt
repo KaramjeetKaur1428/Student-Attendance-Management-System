@@ -1,0 +1,20 @@
+Students (student_id PK) 1 --------< Attendance >-------- 1 Subjects (subject_id PK)
+
+Entities:
+1. Students(student_id, name, class)
+2. Subjects(subject_id, subject_name)
+3. Attendance(attendance_id, student_id FK, subject_id FK, date, status)
+
+Relationships:
+- One Student can have many Attendance records
+- One Subject can have many Attendance records
+Students (student_id PK) 1 --------< Attendance >-------- 1 Subjects (subject_id PK)
+
+Entities:
+1. Students(student_id, name, class)
+2. Subjects(subject_id, subject_name)
+3. Attendance(attendance_id, student_id FK, subject_id FK, date, status)
+
+Relationships:
+- One Student can have many Attendance records
+- One Subject can have many Attendance records

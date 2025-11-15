@@ -1,0 +1,12 @@
+Student Attendance Management System – SQL Mini Project
+
+This project implements a simple database system for storing and tracking student attendance. 
+It contains three main tables: Students, Subjects, and Attendance. The database allows storing 
+student information, subjects offered, and daily attendance status for each student–subject pair.
+
+The Attendance table uses foreign keys to link each record to a valid student and subject. 
+Useful SQL queries include listing attendance for a student, counting present days, and 
+generating subject-wise statistics. This project demonstrates table creation, referential 
+integrity, joins, aggregations, and basic database design principles.
+
+This is suitable for college assignments and GitHub portfolio projects.
